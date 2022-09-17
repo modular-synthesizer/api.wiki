@@ -4,8 +4,8 @@ Tools are templates used to describe the structure of a type of modules. They de
 
 ## Tools Creation
 
-__verb :__ `POST`
-__URL :__ `/tools`
+__verb :__ `POST`  
+__URL :__ `/tools`  
 __body example :__
 
 ```json
